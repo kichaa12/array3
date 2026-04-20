@@ -10,3 +10,4 @@ void get_min_max(const std::vector<int>& data, int *min, int *max) {
         if (val > *max) *max = val;
     }
 }
+// Implementation of Task 2
