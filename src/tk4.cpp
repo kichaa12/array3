@@ -9,3 +9,4 @@ std::vector<double>& get_mult_avg(const std::vector<int>& src, std::vector<doubl
     }
     return dst;
 }
+// Implementation of Task 4
