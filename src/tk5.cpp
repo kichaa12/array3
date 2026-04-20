@@ -7,3 +7,4 @@ std::vector<double>& get_sqrt(const std::vector<int>& src, std::vector<double>& 
     }
     return dst;
 }
+// Implementation of Task 5
