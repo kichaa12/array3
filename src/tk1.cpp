@@ -13,3 +13,4 @@ bool input_from_console(std::vector<int>& data) {
     }
     return true;
 }
+// Implementation of Task 1
